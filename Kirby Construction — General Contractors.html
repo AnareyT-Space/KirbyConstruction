@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<!-- saved from url=(0102)file:///C:/Users/Administrator/Downloads/Kirby%20Construction%20%E2%80%94%20General%20Contractors.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kirby Construction — General Contractors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Kirby Construction — General Contractors_files/css2" rel="stylesheet">
+<style>
+  :root{
+    --charcoal:#3D3936;
+    --charcoal-deep:#262320;
+    --cream:#F6F1E8;
+    --cream-dim:#EBE2CF;
+    --ink:#2A2724;
+    --ink-soft:#5C564D;
+    --white:#FDFBF6;
+    --brass:#B8935A;
+    --brass-deep:#93743F;
+    --line: rgba(253,251,246,0.18);
+    --line-dark: rgba(42,39,36,0.14);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+  }
+  h1,h2,h3,.display{
+    font-family:'Playfair Display', serif;
+    font-weight:600;
+    letter-spacing:0.002em;
+  }
+  .eyebrow-font{
+    font-family:'Inter',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.18em;
+    font-size:0.76rem;
+    font-weight:600;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 40px;}
+  @media (max-width:700px){.wrap{padding:0 22px;}}
+  ::selection{background:var(--brass); color:var(--white);}
+  :focus-visible{outline:2px solid var(--brass); outline-offset:3px;}
+
+  /* ===== Header ===== */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(38,35,32,0.94);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 40px; max-width:1200px; margin:0 auto;
+  }
+  .brand{display:flex; align-items:center; gap:12px;}
+  .brand img{height:40px; width:auto; display:block;}
+  .nav-links{display:flex; align-items:center; gap:34px; list-style:none;}
+  .nav-links a{
+    color:var(--cream-dim); font-size:0.78rem; letter-spacing:0.12em;
+    text-transform:uppercase; font-family:'Inter',sans-serif; font-weight:600;
+    transition:color .2s;
+  }
+  .nav-links a:hover{color:var(--brass);}
+  .nav-cta{
+    display:inline-block; color:var(--charcoal-deep) !important; background:var(--brass);
+    padding:10px 20px; font-size:0.76rem !important; letter-spacing:0.1em;
+    border-radius:1px; transition:background .2s;
+  }
+  .nav-cta:hover{background:var(--white) !important;}
+  .nav-toggle{display:none;}
+  @media (max-width:860px){
+    .nav-links{
+      position:fixed; top:68px; left:0; right:0; bottom:0;
+      background:var(--charcoal-deep); flex-direction:column; align-items:flex-start; gap:0;
+      padding:20px 30px; transform:translateY(-110%); transition:transform .3s ease;
+    }
+    .nav-links.open{transform:translateY(0);}
+    .nav-links li{border-bottom:1px solid var(--line); width:100%;}
+    .nav-links a{display:block; padding:16px 0;}
+    .nav-toggle{
+      display:block; background:none; border:1px solid var(--line); color:var(--white);
+      width:38px; height:34px; font-size:1.1rem; cursor:pointer; border-radius:1px;
+    }
+  }
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end;
+    background:var(--charcoal); color:var(--white); overflow:hidden; padding-top:68px;
+  }
+  .hero-bg{
+    position:absolute; inset:0; z-index:0;
+    background:
+      radial-gradient(ellipse 900px 600px at 78% 12%, rgba(184,147,90,0.14), transparent 60%),
+      linear-gradient(180deg, rgba(38,35,32,0.15) 0%, rgba(38,35,32,0.55) 60%, var(--charcoal-deep) 100%),
+      linear-gradient(135deg, #47423e 0%, #33302c 60%);
+  }
+  .hero-monogram{
+    position:absolute; right:-6%; top:50%; transform:translateY(-50%);
+    width:min(58vw, 660px); opacity:0.9; z-index:0;
+  }
+  @media (max-width:860px){.hero-monogram{opacity:0.35; width:80vw; right:-20%;}}
+  .hero-inner{
+    position:relative; z-index:2; max-width:1200px; margin:0 auto; width:100%;
+    padding:0 40px 78px;
+  }
+  @media (max-width:700px){.hero-inner{padding:0 22px 56px;}}
+  .hero-eyebrow{
+    display:flex; align-items:center; gap:12px; margin-bottom:24px;
+    color:var(--brass); font-size:0.78rem; letter-spacing:0.22em; text-transform:uppercase;
+  }
+  .hero-eyebrow .rule{width:40px; height:1px; background:var(--brass);}
+  .hero h1{
+    font-size:clamp(2.6rem, 6.6vw, 5.6rem); line-height:1.04; color:var(--white);
+    max-width:820px; font-weight:600;
+  }
+  .hero h1 em{font-style:italic; color:var(--brass); font-weight:500;}
+  .hero-sub{
+    margin-top:26px; max-width:520px; color:var(--cream-dim); font-size:1.05rem;
+  }
+  .hero-actions{display:flex; gap:16px; margin-top:38px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:15px 28px; font-size:0.78rem; letter-spacing:0.12em; text-transform:uppercase;
+    font-weight:600; border-radius:1px; transition:all .2s; cursor:pointer; border:1px solid transparent;
+    font-family:'Inter',sans-serif;
+  }
+  .btn-primary{background:var(--brass); color:var(--charcoal-deep);}
+  .btn-primary:hover{background:var(--white); transform:translateY(-1px);}
+  .btn-outline{border-color:var(--line); color:var(--white);}
+  .btn-outline:hover{border-color:var(--white);}
+  .hero-stats{
+    display:flex; gap:0; margin-top:56px; border-top:1px solid var(--line); padding-top:22px;
+    max-width:760px; flex-wrap:wrap;
+  }
+  .hero-stats div{padding-right:44px; margin-right:44px; border-right:1px solid var(--line);}
+  .hero-stats div:last-child{border-right:none;}
+  .hero-stats .num{font-family:'Playfair Display',serif; font-size:1.9rem; color:var(--white);}
+  .hero-stats .lbl{font-size:0.72rem; letter-spacing:0.1em; color:var(--cream-dim); text-transform:uppercase; margin-top:4px;}
+  @media (max-width:600px){.hero-stats div{padding-right:26px; margin-right:26px;}}
+
+  /* ===== Section shell ===== */
+  section{position:relative;}
+  .section-pad{padding:110px 0;}
+  @media (max-width:700px){.section-pad{padding:70px 0;}}
+  .kicker{
+    display:flex; align-items:center; gap:12px; color:var(--brass-deep);
+    font-size:0.76rem; letter-spacing:0.2em; text-transform:uppercase; margin-bottom:18px;
+  }
+  .kicker .rule{width:32px; height:1px; background:var(--brass-deep);}
+  .section-head{max-width:640px; margin-bottom:60px;}
+  .section-head h2{font-size:clamp(1.9rem,3.6vw,2.9rem); line-height:1.12;}
+  .section-head p{margin-top:18px; color:var(--ink-soft); font-size:1.02rem; max-width:560px;}
+
+  /* ===== Approach strip ===== */
+  .approach{background:var(--charcoal); color:var(--white);}
+  .approach-grid{display:grid; grid-template-columns:repeat(3,1fr);}
+  .approach-item{
+    padding:56px 40px; border-right:1px solid var(--line);
+    transition:background .25s; position:relative;
+  }
+  .approach-item:last-child{border-right:none;}
+  .approach-item:hover{background:rgba(184,147,90,0.09);}
+  .approach-item .idx{color:var(--brass); font-size:0.78rem; margin-bottom:18px; letter-spacing:0.15em;}
+  .approach-item h3{font-size:1.35rem; margin-bottom:10px; font-weight:600;}
+  .approach-item p{color:var(--cream-dim); font-size:0.92rem;}
+  @media (max-width:860px){
+    .approach-grid{grid-template-columns:1fr;}
+    .approach-item{border-right:none; border-bottom:1px solid var(--line);}
+  }
+
+  /* ===== Services ===== */
+  .services-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:var(--line-dark); border:1px solid var(--line-dark);
+  }
+  .service-card{background:var(--cream); padding:38px 28px; min-height:220px; display:flex; flex-direction:column;}
+  .service-card .tag{font-size:0.72rem; color:var(--brass-deep); margin-bottom:20px; letter-spacing:0.14em; text-transform:uppercase;}
+  .service-card h3{font-size:1.15rem; margin-bottom:10px; font-weight:600;}
+  .service-card p{font-size:0.9rem; color:var(--ink-soft); flex-grow:1;}
+  @media (max-width:940px){.services-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.services-grid{grid-template-columns:1fr;}}
+
+  /* ===== Process ===== */
+  .process{background:var(--cream-dim);}
+  .process-list{border-top:1px solid var(--line-dark);}
+  .process-row{
+    display:grid; grid-template-columns:90px 1fr 1fr; gap:30px; align-items:center;
+    padding:34px 0; border-bottom:1px solid var(--line-dark);
+  }
+  .process-row .step-num{
+    font-family:'Playfair Display',serif; font-size:2rem; color:var(--brass); font-style:italic;
+  }
+  .process-row h3{font-size:1.2rem; font-weight:600;}
+  .process-row p{color:var(--ink-soft); font-size:0.92rem;}
+  @media (max-width:760px){
+    .process-row{grid-template-columns:50px 1fr; grid-template-areas:"n h" "n p";}
+    .process-row .step-num{grid-area:n; font-size:1.5rem;}
+    .process-row h3{grid-area:h;}
+    .process-row p{grid-area:p;}
+  }
+
+  /* ===== Projects ===== */
+  .projects-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .project-card{
+    position:relative; aspect-ratio:4/5; overflow:hidden; border-radius:1px;
+    display:flex; align-items:flex-end; padding:24px; color:var(--white);
+  }
+  .project-card::before{content:''; position:absolute; inset:0; z-index:0;}
+  .project-card .content{position:relative; z-index:1;}
+  .project-card .tag{font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--brass);}
+  .project-card h3{font-size:1.15rem; margin-top:6px; font-weight:600;}
+  .p1::before{background:linear-gradient(160deg,#5a5048,#2c2924 70%);}
+  .p2::before{background:linear-gradient(160deg,#4a4844,#22201d 70%);}
+  .p3::before{background:linear-gradient(160deg,#635238,#2a231a 70%);}
+  .p4::before{background:linear-gradient(160deg,#4a453e,#211f1c 70%);}
+  .p5::before{background:linear-gradient(160deg,#5c4a37,#241c14 70%);}
+  .p6::before{background:linear-gradient(160deg,#524e47,#211f1c 70%);}
+  .project-card::after{
+    content:''; position:absolute; inset:0;
+    background-image:repeating-linear-gradient(45deg, rgba(253,251,246,0.04) 0 2px, transparent 2px 14px);
+  }
+  @media (max-width:900px){.projects-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.projects-grid{grid-template-columns:1fr;}}
+
+  /* ===== Quote CTA band ===== */
+  .cta-band{background:var(--brass); color:var(--charcoal-deep); padding:74px 0; text-align:center;}
+  .cta-band h2{font-size:clamp(1.7rem,4vw,2.6rem); max-width:780px; margin:0 auto 26px;}
+  .cta-band .btn-primary{background:var(--charcoal-deep); color:var(--white);}
+  .cta-band .btn-primary:hover{background:#000;}
+
+  /* ===== About ===== */
+  .about-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:70px; align-items:start;}
+  .about-visual{
+    aspect-ratio:4/5; position:relative; background:var(--charcoal); border-radius:1px; overflow:hidden;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .about-visual svg{width:56%; height:56%; opacity:0.92;}
+  .about-visual .badge{position:absolute; bottom:28px; left:28px; color:var(--white);}
+  .about-visual .badge .num{font-family:'Playfair Display',serif; font-style:italic; font-size:3rem; line-height:1;}
+  .about-visual .badge .lbl{font-size:0.75rem; letter-spacing:0.12em; color:var(--cream-dim); text-transform:uppercase; margin-top:6px;}
+  .about-copy p{color:var(--ink-soft); margin-bottom:20px; font-size:1.02rem;}
+  .about-list{list-style:none; margin-top:30px;}
+  .about-list li{display:flex; gap:14px; padding:16px 0; border-top:1px solid var(--line-dark); font-size:0.95rem;}
+  .about-list li:last-child{border-bottom:1px solid var(--line-dark);}
+  .about-list .mark{color:var(--brass-deep); font-weight:700;}
+  @media (max-width:860px){.about-grid{grid-template-columns:1fr;}}
+
+  /* ===== Testimonial ===== */
+  .testimonial{background:var(--charcoal); color:var(--white);}
+  .testimonial-inner{max-width:800px; margin:0 auto; text-align:center;}
+  .testimonial blockquote{
+    font-family:'Playfair Display',serif; font-weight:500; font-style:italic;
+    font-size:clamp(1.3rem,2.6vw,2rem); line-height:1.45;
+  }
+  .testimonial cite{
+    display:block; margin-top:28px; font-style:normal; color:var(--brass);
+    font-size:0.85rem; letter-spacing:0.1em; text-transform:uppercase; font-family:'Inter',sans-serif;
+  }
+
+  /* ===== Contact / Footer ===== */
+  footer{background:var(--charcoal-deep); color:var(--white); border-top:1px solid var(--line);}
+  .footer-grid{display:grid; grid-template-columns:1.3fr 1fr 1fr 1fr; gap:50px; padding:80px 0 50px;}
+  .footer-brand{display:flex; align-items:center; gap:12px; margin-bottom:18px;}
+  .footer-brand img{height:46px; width:auto;}
+  .footer-desc{color:var(--cream-dim); font-size:0.92rem; max-width:280px;}
+  .footer-col h4{
+    font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--brass);
+    margin-bottom:18px; font-family:'Inter',sans-serif; font-weight:700;
+  }
+  .footer-col a, .footer-col p{display:block; color:var(--cream-dim); font-size:0.92rem; margin-bottom:12px; transition:color .2s;}
+  .footer-col a:hover{color:var(--white);}
+  .footer-bottom{
+    border-top:1px solid var(--line); padding:26px 0; display:flex; justify-content:space-between;
+    align-items:center; font-size:0.78rem; color:var(--cream-dim); flex-wrap:wrap; gap:12px;
+  }
+  @media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr; row-gap:40px;}}
+  @media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="file:///C:/Users/Administrator/Downloads/index.html#top" class="brand">
+      <img src="file:///C:/Users/Administrator/Downloads/assets/logo.jpg" alt="Kirby Construction">
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="file:///C:/Users/Administrator/Downloads/index.html#services">HOME</a></li>
+      <li><a href="file:///C:/Users/Administrator/Downloads/index.html#process">AVAILABILITY</a></li>
+      <li><a href="file:///C:/Users/Administrator/Downloads/index.html#projects">CONTACT US</a></li>
+      <li><a href="file:///C:/Users/Administrator/Downloads/index.html#about">About</a></li>
+      <li><a href="file:///C:/Users/Administrator/Downloads/index.html#contact" class="nav-cta">CALL TODAY!</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <svg class="hero-monogram" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="200" cy="200" r="150" fill="none" stroke="#FDFBF6" stroke-opacity="0.14" stroke-width="2"></circle>
+    <line x1="150" y1="70" x2="150" y2="330" stroke="#FDFBF6" stroke-opacity="0.16" stroke-width="2"></line>
+    <line x1="150" y1="200" x2="260" y2="90" stroke="#FDFBF6" stroke-opacity="0.16" stroke-width="2"></line>
+    <line x1="150" y1="200" x2="260" y2="310" stroke="#FDFBF6" stroke-opacity="0.16" stroke-width="2"></line>
+    <g stroke="#B8935A" stroke-opacity="0.5" stroke-width="1.5">
+      <line x1="118" y1="95" x2="150" y2="105"></line>
+      <line x1="112" y1="120" x2="150" y2="128"></line>
+      <line x1="108" y1="146" x2="150" y2="151"></line>
+      <line x1="106" y1="173" x2="150" y2="175"></line>
+      <line x1="106" y1="200" x2="150" y2="200"></line>
+      <line x1="106" y1="227" x2="150" y2="225"></line>
+      <line x1="108" y1="254" x2="150" y2="249"></line>
+      <line x1="112" y1="280" x2="150" y2="272"></line>
+      <line x1="118" y1="305" x2="150" y2="295"></line>
+    </g>
+  </svg>
+  <div class="hero-inner">
+    <div class="hero-eyebrow reveal in"><span class="rule"></span>General Contractor · Est. 1994</div>
+    <h1>Build More Than a Home<br><em>Build the Life You Want.</em></h1>
+    <p class="hero-sub">Looking for a custom home builder in Utah? Kirby Construction can help turn your vision into reality. From choosing your homesite to building your dream home, we offer an opportunity to create a property designed around your lifestyle.</p>
+    <p class="hero-sub">Discover 2.5-acre residential lots in Genola, Utah, offering the space, privacy, and flexibility you’ve been looking for. These spacious properties are ideal for affluent families and professionals who want to build a custom home in a peaceful setting while remaining within reach of the Provo and Spanish Fork markets.
+</p><div class="hero-actions">
+      <a href="file:///C:/Users/Administrator/Downloads/index.html#contact" class="btn btn-primary">CHECK AVAILABILITY</a>
+      <a href="file:///C:/Users/Administrator/Downloads/index.html#projects" class="btn btn-outline">INQUIRE NOW</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="num">31</div><div class="lbl">Years Building</div></div>
+      <div><div class="num">460+</div><div class="lbl">Projects Completed</div></div>
+      <div><div class="num">100%</div><div class="lbl">Licensed &amp; Bonded</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="approach">
+  <div class="approach-grid">
+    <a href="file:///C:/Users/Administrator/Downloads/index.html#projects" class="approach-item reveal in">
+      <div class="idx eyebrow-font">01 / View</div>
+      <h3>Our Projects</h3>
+      <p>Custom homes, remodels, and commercial builds across the region.</p>
+    </a>
+    <a href="file:///C:/Users/Administrator/Downloads/index.html#process" class="approach-item reveal in">
+      <div class="idx eyebrow-font">02 / Learn</div>
+      <h3>How We Build</h3>
+      <p>A five-step process from first walk-through to final walkthrough.</p>
+    </a>
+    <a href="file:///C:/Users/Administrator/Downloads/index.html#contact" class="approach-item reveal in">
+      <div class="idx eyebrow-font">03 / Start</div>
+      <h3>Get a Quote</h3>
+      <p>Tell us about the site and scope — we'll call back within a day.</p>
+    </a>
+  </div>
+</section>
+
+<section class="section-pad" id="services">
+  <div class="wrap">
+    <div class="section-head reveal in">
+      <div class="kicker"><span class="rule"></span>What We Do</div>
+      <h2>Built for the ground you're standing on.</h2>
+      <p>Every site is different — soil, slope, code, budget. We scope the job around your lot, not a template.</p>
+    </div>
+    <div class="services-grid reveal in">
+      <div class="service-card">
+        <div class="tag">Residential</div>
+        <h3>Custom Homes</h3>
+        <p>Ground-up builds designed with your architect or ours, from site prep through final inspection.</p>
+      </div>
+      <div class="service-card">
+        <div class="tag">Renovation</div>
+        <h3>Additions &amp; Remodels</h3>
+        <p>Kitchens, second stories, in-law suites — matched to your home's existing structure and style.</p>
+      </div>
+      <div class="service-card">
+        <div class="tag">Commercial</div>
+        <h3>Commercial Build-Outs</h3>
+        <p>Retail, office, and light-industrial spaces built to open on schedule and pass inspection the first time.</p>
+      </div>
+      <div class="service-card">
+        <div class="tag">Consulting</div>
+        <h3>Design-Build</h3>
+        <p>One team from concept sketches through permitting, so design decisions stay buildable and on-budget.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process section-pad" id="process">
+  <div class="wrap">
+    <div class="section-head reveal in">
+      <div class="kicker"><span class="rule"></span>The Process</div>
+      <h2>Five steps. No surprises.</h2>
+    </div>
+    <div class="process-list reveal in">
+      <div class="process-row">
+        <div class="step-num">01</div>
+        <h3>Site Walk &amp; Estimate</h3>
+        <p>We walk the lot or existing structure with you and return a written estimate within a week.</p>
+      </div>
+      <div class="process-row">
+        <div class="step-num">02</div>
+        <h3>Design &amp; Permitting</h3>
+        <p>Drawings get finalized and we handle the permit filings with the local building department.</p>
+      </div>
+      <div class="process-row">
+        <div class="step-num">03</div>
+        <h3>Scheduling</h3>
+        <p>You get a real construction calendar with milestones, not a vague "8 to 12 weeks."</p>
+      </div>
+      <div class="process-row">
+        <div class="step-num">04</div>
+        <h3>Build</h3>
+        <p>A dedicated site supervisor and weekly progress updates, in writing, whether you ask or not.</p>
+      </div>
+      <div class="process-row">
+        <div class="step-num">05</div>
+        <h3>Walkthrough &amp; Close-Out</h3>
+        <p>A final inspection together, a punch list cleared before we invoice, and warranty paperwork in hand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="projects">
+  <div class="wrap">
+    <div class="section-head reveal in">
+      <div class="kicker"><span class="rule"></span>Selected Work</div>
+      <h2>Recent projects.</h2>
+    </div>
+    <div class="projects-grid reveal in">
+      <div class="project-card p1"><div class="content"><div class="tag">Residential</div><h3>Ridgeline Farmhouse</h3></div></div>
+      <div class="project-card p2"><div class="content"><div class="tag">Commercial</div><h3>Harbor St. Office Build-Out</h3></div></div>
+      <div class="project-card p3"><div class="content"><div class="tag">Addition</div><h3>Elm Grove Second Story</h3></div></div>
+      <div class="project-card p4"><div class="content"><div class="tag">Residential</div><h3>Cedar Hollow Custom Home</h3></div></div>
+      <div class="project-card p5"><div class="content"><div class="tag">Remodel</div><h3>Birchwood Kitchen &amp; Deck</h3></div></div>
+      <div class="project-card p6"><div class="content"><div class="tag">Commercial</div><h3>Maple Ave. Retail Fit-Out</h3></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band reveal in">
+  <div class="wrap">
+    <h2>Have a lot, a floor plan, or just an idea? Let's price it out.</h2>
+    <a href="file:///C:/Users/Administrator/Downloads/index.html#contact" class="btn btn-primary">Request a Quote →</a>
+  </div>
+</div>
+
+<section class="section-pad" id="about">
+  <div class="wrap about-grid">
+    <div class="about-visual reveal in">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#FDFBF6" stroke-width="3"></circle>
+        <line x1="150" y1="70" x2="150" y2="330" stroke="#FDFBF6" stroke-width="3"></line>
+        <line x1="150" y1="200" x2="260" y2="90" stroke="#FDFBF6" stroke-width="3"></line>
+        <line x1="150" y1="200" x2="260" y2="310" stroke="#FDFBF6" stroke-width="3"></line>
+        <g stroke="#FDFBF6" stroke-width="2">
+          <line x1="118" y1="95" x2="150" y2="105"></line>
+          <line x1="112" y1="120" x2="150" y2="128"></line>
+          <line x1="108" y1="146" x2="150" y2="151"></line>
+          <line x1="106" y1="173" x2="150" y2="175"></line>
+          <line x1="106" y1="200" x2="150" y2="200"></line>
+          <line x1="106" y1="227" x2="150" y2="225"></line>
+          <line x1="108" y1="254" x2="150" y2="249"></line>
+          <line x1="112" y1="280" x2="150" y2="272"></line>
+          <line x1="118" y1="305" x2="150" y2="295"></line>
+        </g>
+      </svg>
+      <div class="badge">
+        <div class="num">31</div>
+        <div class="lbl">Years in the field</div>
+      </div>
+    </div>
+    <div class="about-copy reveal in">
+      <div class="kicker"><span class="rule"></span>About Us</div>
+      <h2 style="margin-bottom:22px; font-size:clamp(1.9rem,3.2vw,2.6rem);">A crew, not a call center.</h2>
+      <p>Kirby Construction started in 1994 as a two-person framing outfit. Three decades later we're still owner-operated, still answering our own phones, and still on-site more than we're in an office.</p>
+      <p>We keep project counts low on purpose — one supervisor per site, one point of contact for you, from the first estimate to the final walkthrough.</p>
+      <ul class="about-list">
+        <li><span class="mark">—</span> Licensed, bonded, and insured in-state</li>
+        <li><span class="mark">—</span> Fixed-scope contracts, no open-ended change orders</li>
+        <li><span class="mark">—</span> Weekly written progress updates on every job</li>
+        <li><span class="mark">—</span> 2-year workmanship warranty on all builds</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="testimonial section-pad">
+  <div class="wrap testimonial-inner reveal in">
+    <blockquote>"They gave us a schedule on day one and hit every date on it. No change-order surprises, no vanishing subcontractors — just a finished addition that looks like it was always part of the house."</blockquote>
+    <cite>— Homeowner, Elm Grove Second Story</cite>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="file:///C:/Users/Administrator/Downloads/assets/logo.jpg" alt="Kirby Construction">
+        </div>
+        <p class="footer-desc">General contractor serving residential and commercial clients since 1994. Licensed, bonded, and insured.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+18014048415">(801) 404-8415</a>
+        <a href="mailto:Derek@kirbyconstruct.com">Derek@kirbyconstruct.com</a>
+        <p>1016 E 1600 S<br>Mapleton, UT 84664</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="file:///C:/Users/Administrator/Downloads/index.html#services">Availability</a>
+        <a href="file:///C:/Users/Administrator/Downloads/index.html#process">Contact Us</a>
+        <a href="file:///C:/Users/Administrator/Downloads/index.html#projects">About</a>
+        <a href="file:///C:/Users/Administrator/Downloads/index.html#about">Blogs</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get Started</h4>
+        <a href="file:///C:/Users/Administrator/Downloads/index.html#contact">Schedule A Tour</a>
+        <a href="tel:+18015551234">Inquire Now</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Kirby Construction. All rights reserved.</span>
+      <span>Licensed General Contractor · Lic. #GC-04821</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); } });
+  }, {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+
+
+</body></html>
